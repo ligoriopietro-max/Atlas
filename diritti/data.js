@@ -1,6 +1,6 @@
 window.ATLAS_DIRITTI_DATA = {
   "schemaVersion": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-09",
   "records": [
     {
       "id": "IT-PDV-001",
@@ -88,15 +88,17 @@ window.ATLAS_DIRITTI_DATA = {
       "regions": [],
       "provinces": [],
       "status": "vigente",
-      "summary": "Prestazione economica destinata all’inserimento scolastico e sociale dei minori che possiedono i requisiti previsti.",
+      "summary": "Nel 2026: 340,71 € mensili, fino a 12 mensilità in relazione alla frequenza.",
       "requirements": [
         "Età inferiore a 18 anni.",
         "Requisiti sanitari, reddituali e amministrativi previsti dalla legge.",
-        "Frequenza delle attività ammesse dalla disciplina della prestazione."
+        "Frequenza delle attività ammesse dalla disciplina della prestazione.",
+        "Frequenza scolastica o terapeutica ammessa dalla normativa."
       ],
       "steps": [
         "Consulta requisiti, incompatibilità e importi aggiornati sul sito INPS.",
-        "Verifica il procedimento di riconoscimento applicabile al territorio."
+        "Verifica il procedimento di riconoscimento applicabile al territorio.",
+        "Verifica gli obblighi di dichiarazione periodica e comunica cessazione o cambio di scuola."
       ],
       "keywords": [
         "frequenza",
@@ -109,9 +111,9 @@ window.ATLAS_DIRITTI_DATA = {
       ],
       "source": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-mensile-di-frequenza.html",
       "sourceName": "INPS · Indennità di frequenza",
-      "note": "Importi e limiti reddituali non riportati: consulta la fonte aggiornata.",
-      "checked": "2026-11-27",
-      "review": "da validare per pubblicazione",
+      "note": "Limite reddituale personale del minore: 5.852,21 € annui nel 2026, non ISEE familiare. Incompatibile con accompagnamento; possibile scelta del trattamento più favorevole.",
+      "checked": "2026-12-09",
+      "review": "Fonte istituzionale consultata",
       "deadline": ""
     },
     {
@@ -181,6 +183,117 @@ window.ATLAS_DIRITTI_DATA = {
       "note": "Non equivale alla pensione previdenziale di inabilità.",
       "checked": "2026-11-27",
       "review": "da validare per pubblicazione",
+      "deadline": ""
+    },
+    {
+      "id": "PU-SF-2027",
+      "title": "Sostegno familiare 2027–2028",
+      "category": "Contributi economici",
+      "audience": [
+        "minori",
+        "adulti"
+      ],
+      "territory": "Puglia",
+      "regions": [
+        "Puglia"
+      ],
+      "provinces": [],
+      "status": "vigente",
+      "summary": "700 € mensili per 24 mesi, massimo 16.800 €.",
+      "requirements": [
+        "Residenza in Puglia e condizione di disabilità gravissima e non autosufficienza secondo avviso.",
+        "Accompagnamento o condizione alternativa di non autosufficienza prevista.",
+        "ISEE valido: massimo 60.000 € adulti, 80.000 € minori.",
+        "Caregiver familiare residente in Puglia."
+      ],
+      "steps": [
+        "Accedi a https://bandi.pugliasociale.regione.puglia.it con SPID, CIE o CNS.",
+        "Consulta avviso e allegati prima di inviare la domanda.",
+        "Allega impegno del caregiver e documento di identità."
+      ],
+      "keywords": [
+        "caregiver",
+        "assistenza",
+        "autismo",
+        "bando"
+      ],
+      "source": "https://cai.regione.puglia.it/web/welfare-diritti-e-cittadinanza/-/sostegno-familiare-2027-2028-domande-dal-17-novembre-2026",
+      "sourceName": "Regione Puglia",
+      "note": "Alternativo al Patto di Cura; incompatibilità con PRO.V.I. e altri interventi indicati nell’avviso. Graduatoria, non erogazione automatica.",
+      "checked": "2026-12-09",
+      "review": "Fonte istituzionale consultata",
+      "deadline": "2026-12-17T12:00:00+01:00"
+    },
+    {
+      "id": "PU-PC-2027",
+      "title": "Patto di Cura 2027–2029",
+      "category": "Contributi economici",
+      "audience": [
+        "minori",
+        "adulti"
+      ],
+      "territory": "Puglia",
+      "regions": [
+        "Puglia"
+      ],
+      "provinces": [],
+      "status": "vigente",
+      "summary": "Fino a 1.290 € mensili con assunzione diretta o 1.340 € tramite agenzia autorizzata, per 27 mesi.",
+      "requirements": [
+        "Residenza in Puglia e condizione di disabilità gravissima e non autosufficienza secondo avviso.",
+        "Accompagnamento o condizione alternativa di non autosufficienza prevista.",
+        "ISEE valido: massimo 60.000 € adulti, 80.000 € minori.",
+        "Contratto di assistenza domestica di almeno 12 mesi, secondo livelli e orari dell’avviso."
+      ],
+      "steps": [
+        "Accedi a https://bandi.pugliasociale.regione.puglia.it con SPID, CIE o CNS.",
+        "Consulta avviso e allegati prima di inviare la domanda."
+      ],
+      "keywords": [
+        "assistenza",
+        "caregiver",
+        "bando",
+        "autismo"
+      ],
+      "source": "https://protezionecivile.regione.puglia.it/it/web/welfare-diritti-e-cittadinanza/-/patto-di-cura-2027-2029-al-via-le-domande-dal-17-novembre",
+      "sourceName": "Regione Puglia",
+      "note": "Alternativo al Sostegno familiare e incompatibile con progetti PRO.V.I. attivi. Verificare condizioni contrattuali e graduatoria.",
+      "checked": "2026-12-09",
+      "review": "Fonte istituzionale consultata",
+      "deadline": "2026-12-17T12:00:00+01:00"
+    },
+    {
+      "id": "IT-AUU-2026",
+      "title": "Assegno unico per figli con disabilità",
+      "category": "Contributi economici",
+      "audience": [
+        "minori",
+        "adulti"
+      ],
+      "territory": "Italia",
+      "regions": [],
+      "provinces": [],
+      "status": "vigente",
+      "summary": "Assegno per figli con disabilità a carico senza limite di età; importi e soglie 2026 rivalutati dell’1,4%.",
+      "requirements": [
+        "Figlio con disabilità a carico e requisiti del richiedente previsti da INPS."
+      ],
+      "steps": [
+        "Controlla domanda già accolta e dati della disabilità.",
+        "Verifica ISEE e importi nel fascicolo INPS; comunica variazioni.",
+        "Per eventuali arretrati legati alla disabilità chiedi verifica specifica a INPS o patronato."
+      ],
+      "keywords": [
+        "assegno unico",
+        "maggiorazione",
+        "arretrati",
+        "isee"
+      ],
+      "source": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html",
+      "sourceName": "INPS",
+      "note": "Le domande accolte proseguono senza nuova domanda. La scadenza DSU del 30 giugno per arretrati ISEE non determina automaticamente gli arretrati per disabilità.",
+      "checked": "2026-12-09",
+      "review": "Fonte istituzionale consultata",
       "deadline": ""
     }
   ]
