@@ -1,4 +1,4 @@
-const CACHE_NAME='atlas-public-demo-1-0-a19';
+const CACHE_NAME='atlas-public-demo-1-0-a21';
 const CORE=['./','./index.html','./strumenti.html','./diritti/index.html','./diritti/data.js','./assets/site.css','./assets/site.js','./assets/demo18.css','./assets/demo18.js','./manifest.webmanifest','./assets/icons/atlas-192.png','./assets/icons/atlas-512.png','./assets/icons/atlas-mark.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('atlas-public-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
