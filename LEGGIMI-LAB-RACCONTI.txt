@@ -1,0 +1,57 @@
+ATLAS — RACCONTI SOCIALI / LAB v0.3 (demo)
+16 dicembre 2026
+
+AGGIORNAMENTO INCREMENTALE
+Base: Atlas A22. Non sostituisce A22 se non è stato ancora installato.
+Compatibile con A23 Diritti. Nessun file diritti/ incluso.
+1. Estrai Lab.zip.
+2. Carica i file e le cartelle mantenendo esattamente i percorsi
+   nella radice di GitHub Atlas (come per A22/A23).
+   Non caricare il file ZIP come singolo file.
+   Usa backup/commit precedente prima di sostituire i file.
+3. Il presente LEGGIMI è soltanto informativo: non serve caricarlo.
+4. Attendi GitHub Pages; ricarica la pagina (se serve Ctrl+F5).
+5. Non modificare la cartella strumenti/agenda/assets/mulberry:
+   i pittogrammi esistenti sono riutilizzati.
+
+PROVA RAPIDA (solo dati inventati)
+- Lab > Racconti sociali > Passeggiare in sicurezza > Personalizza.
+- Modifica un testo, salva, leggi anteprima e PDF/stampa.
+- Nell'editor Lab scegli Persona A + Professionista A
+  (permesso iniziale lettura e contributi).
+  Conferma la revisione e condividi la copia.
+- Dashboard persona: scegli Persona A, sezione Racconti sociali.
+  Apri, leggi e registra un riscontro.
+- Torna in Lab > Racconti condivisi, scegli gli stessi profili.
+  Verifica il riscontro e prova la revoca dall'area famiglia.
+  I racconti condivisi non devono più essere visibili.
+- Strumenti gratuiti > Racconti sociali: modelli, lettura, adattamento
+  base, salvataggio, copia JSON, stampa e ricezione gratuita.
+
+FUNZIONI PRO
+Generatore guidato di bozze, testo/simboli, caricamento immagini di
+fantasia, aggiunta/rimozione/riordino delle pagine, archivio locale,
+associazione a un obiettivo di esempio, condivisione di una copia,
+riscontro e ritiro. Nessun servizio IA o API a pagamento.
+La voce Lab è predisposta per il futuro abbonamento: la demo NON
+include autenticazione, fatturazione, paywall effettivo o condivisione
+tra dispositivi. Tutto risiede nel browser corrente; non usare dati,
+foto o documenti sanitari reali. La revoca è simulata e non può
+ritirare copie già esportate/stampate. Non scrive nel Diario clinico:
+usa la console condivisa dimostrativa già esistente in A22.
+
+MODELLI
+12 racconti, 49 pagine: tutti testi originali da adattare e verificare.
+Non dichiarati conformi ai criteri Social Stories(TM) o clinicamente
+validati. Per la sicurezza stradale è sempre necessaria la supervisione
+dell'adulto e l'adattamento con il professionista.
+Riuso simboli Mulberry Symbols 3.6.1 (CC BY-SA 4.0, © Steve Lee,
+https://mulberrysymbols.org/). Attribuzione anche nella stampa.
+PDF tramite finestra di stampa del browser: scegliere Salva come PDF.
+
+VERIFICHE
+14 controlli automatizzati del modello dati superati. Controlli sintattici
+JS, dipendenze e percorsi pittogrammi superati. I file A23 Diritti
+risultano invariati. Il browser grafico Chromium non era eseguibile
+nell'ambiente di sviluppo: interfaccia reale, PDF, foto e layout mobile
+devono essere verificati in un browser prima dell'incontro.
