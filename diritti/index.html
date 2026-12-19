@@ -3,17 +3,36 @@
 :root{--navy:#173650;--blue:#235b87;--gold:#b9924f;--ink:#193247;--muted:#526879;--line:#dce5ec;--bg:#f4f7fa}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--ink)}button,input,select,textarea{font:inherit}button,a,input,select,textarea{outline-offset:4px}button{cursor:pointer}a{color:var(--blue)}.diritti-main{max-width:1100px;margin:auto;padding:18px 24px}.brand{font-weight:800;letter-spacing:.1em;color:var(--navy);font-size:23px}.brand span{color:var(--gold);font-size:14px;letter-spacing:.08em}.small{font-size:13px;color:var(--muted)}.hero{background:var(--navy);color:white;border-radius:22px;padding:36px;position:relative;overflow:hidden}.hero:after{content:'✧';position:absolute;right:30px;top:-45px;font-size:240px;color:#ffffff0b;pointer-events:none}.eyebrow{color:#e8c78b;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700}h1{font-size:clamp(30px,5vw,44px);line-height:1.12;margin:8px 0 14px}h2{font-size:23px;margin:0 0 12px}h3{margin:5px 0 8px;font-size:20px}p{margin:7px 0 14px}.hero p{max-width:650px;color:#e4edf5}.panel,.record{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.field{flex:1;min-width:150px}label{display:block;font-weight:650;font-size:14px;margin-bottom:6px}input,select,textarea{width:100%;border:1px solid #aebfcd;border-radius:9px;padding:11px;background:white;color:var(--ink)}textarea{min-height:260px;font:13px/1.4 monospace}button{border:1px solid var(--line);background:white;color:var(--navy);padding:10px 15px;border-radius:9px;font-weight:650}.primary{background:var(--blue);color:white;border-color:var(--blue)}.quiet{background:transparent}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.chip{border-radius:24px;padding:7px 12px;font-size:14px}.chip.active{background:var(--navy);color:white;border-color:var(--navy)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.record{margin:0;display:flex;flex-direction:column;align-items:flex-start}.record p{flex:1}.tag{display:inline-block;padding:3px 9px;border-radius:20px;background:#e9f0f5;color:#285675;font-size:12px;font-weight:650}.tag.warn{background:#fff1db;color:#785116}.meta{font-size:13px;color:var(--muted);margin:5px 0 12px}.notice{border-left:3px solid var(--gold);padding:10px 14px;background:#fff9ef;font-size:14px;margin-top:16px}.resultsHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 12px}.resultsHead h2{margin:0}.hidden,[hidden]{display:none!important}dialog{border:1px solid var(--line);border-radius:18px;padding:24px;width:min(690px,calc(100% - 24px));max-height:90vh;color:var(--ink)}dialog::backdrop{background:#172f4599}.close{float:right}li{margin:6px 0}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;padding-left:36px;position:relative;margin:12px 0}.steps li:before{content:counter(step);position:absolute;left:0;top:0;background:#e6eef5;color:var(--navy);font-weight:700;border-radius:50%;width:26px;text-align:center}.guide{display:flex;gap:10px;align-items:center;color:var(--blue);font-weight:700;font-size:14px}.guide span{border-radius:50%;background:#e5eef5;width:28px;text-align:center;line-height:28px}.error{color:#a32323}.success{color:#266343}@media(max-width:650px){.diritti-main{padding:14px}.hero{padding:24px}.panel,.record{padding:17px}.grid{grid-template-columns:1fr}.field{min-width:100%}.resultsHead{align-items:start;flex-direction:column}}
 
 .tag.info{background:#e7f2fc;color:#204e77}.tag.closed{background:#edf0f2;color:#56626a}.tag.open{background:#e1f3eb;color:#255c42}.tag.review{background:#fff1db;color:#785116}.record-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.record .small{overflow-wrap:anywhere}.record h3{line-height:1.28}.record .dateLine{font-size:13px;font-weight:650;margin-bottom:8px}.record .dateLine.urgent{color:#8e4b09}.record .review-note{font-size:13px;color:#785116;margin:4px 0 8px}.detailFacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}.detailFacts>div{border:1px solid var(--line);border-radius:10px;padding:12px;background:#f8fafc;overflow-wrap:anywhere}.detailFacts dt{font-size:12px;font-weight:750;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}.detailFacts dd{margin:4px 0 0}.sourceList a{overflow-wrap:anywhere}.checkrow{display:flex;align-items:center;gap:9px;margin:16px 0 4px;font-weight:650}.checkrow input{width:18px;height:18px;accent-color:var(--navy);margin:0}.archiveSummary{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}.archiveSummary p{margin:5px 0}.archiveSummary button{white-space:nowrap}dialog h3{margin-top:20px}dialog .close{margin-left:10px}.record button{max-width:100%}@media(max-width:650px){.detailFacts{grid-template-columns:1fr}.archiveSummary button{width:100%}.record .tag{font-size:12px}}
-</style><link href="../assets/demo18.css" rel="stylesheet"/><meta content="#125b96" name="theme-color"/></head><body><header class="a18-shell no-print noprint"><div class="a18-topline"></div><div class="a18-nav"><a class="a18-brand" href="../index.html"><img alt="" height="48" src="../assets/icons/atlas-mark.png" width="42"/><span>atlas<small>orientamento e supporto</small></span></a><button aria-controls="a18-navlinks" aria-expanded="false" class="a18-toggle" type="button">Menu <span aria-hidden="true">☰</span></button><nav aria-label="Navigazione principale" class="a18-navlinks" id="a18-navlinks"><a href="../index.html">Home</a><a href="../orientamento.html">Orientamento</a><a href="../strumenti.html">Strumenti</a><a href="../marketplace.html">Servizi</a><a href="../area-famiglia.html">Area personale</a><a href="../biblioteca.html">Biblioteca</a><a aria-current="page" href="index.html">Diritti</a><a href="../account.html">Accedi / Iscriviti</a></nav></div><div class="a18-demobar"><span>DEMO · Archivio con fonti istituzionali</span><a href="../accesso.html">Cambia area dimostrativa</a></div></header><main class="diritti-main" id="contenuto"><section class="hero"><div class="eyebrow">Conoscere. Capire. Agire.</div><h1>Trova i diritti e i sostegni<br/>che possono riguardarti.</h1><p>Informazioni comprensibili, fonti ufficiali e indicazioni per il prossimo passo. Per persone neurodivergenti, famiglie e caregiver, di ogni età.</p><button class="primary" id="start">Inizia il percorso</button></section><div class="notice" role="status">Archivio informativo gratuito: consulta sempre le fonti ufficiali. Le schede con verifica parziale lo indicano esplicitamente; non sono una valutazione individuale del diritto. Nessun dato personale richiesto.</div><section class="panel archiveSummary" aria-label="Aggiornamento dell’archivio"><div><h2>Ultimi aggiornamenti</h2><p id="latestSummary">Consulta le novità nazionali, regionali e locali.</p><p class="small">Le scadenze indicate negli avvisi sono calcolate in ora italiana. Verifica eventuali proroghe sul sito dell’ente.</p></div><button id="showRecent" class="primary">Vedi gli aggiornamenti</button></section><div class="notice" hidden="" id="archiveError" role="alert">Archivio non disponibile o non valido. Riprova più tardi.</div><section class="panel" id="searchPanel"><div class="guide"><span>1</span> Raccontaci cosa cerchi, senza dati personali</div><h2 style="margin-top:12px">Esplora l'archivio</h2><label for="query">Cosa ti serve?</label><input id="query" placeholder="Es. permessi 104, progetto di vita, contributi…" type="search"/><div class="chips" id="categories"></div><div class="guide"><span>2</span> Se vuoi, restringi la ricerca</div><div class="row" style="margin-top:12px"><div class="field"><label for="age">Per chi cerchi?</label><select id="age"><option value="">Tutte le età</option><option value="minori">Bambini e ragazzi (0–17)</option><option value="adulti">Adulti (18+)</option></select></div><div class="field"><label for="region">Regione</label><select id="region"><option value="">Tutta Italia</option></select></div><div class="field"><label for="province">Provincia (facoltativa)</label><input id="province" placeholder="Es. Lecce"/></div><div class="field"><label for="state">Stato della misura</label><select id="state"><option value="">Tutti gli stati</option><option value="bando">Bandi aperti</option><option value="vigente">Prestazioni vigenti</option><option value="sperimentazione">Sperimentazione</option><option value="scaduto">Bandi scaduti</option><option value="transitorio">Disposizioni transitorie</option><option value="futuro">Applicazione futura prevista</option><option value="attesa">In attesa di attuazione</option><option value="proposta">Proposte</option></select></div><div class="field"><label for="scope">Ambito</label><select id="scope"><option value="">Tutti gli ambiti</option><option value="nazionale">Nazionale</option><option value="regionale">Regionale</option><option value="locale">Locale / comunale</option></select></div><button id="clear">Azzera filtri</button></div><label class="checkrow" for="recent"><input id="recent" type="checkbox"/> Solo schede aggiunte o aggiornate in quest’ultimo rilascio</label><div class="notice">Non devi registrarti né inserire diagnosi o documenti. I risultati indicano possibilità da approfondire, non certificano il diritto a una prestazione.</div></section><section id="results"><div class="resultsHead"><div><div class="guide"><span>3</span> Scopri i prossimi passi</div><h2 aria-live="polite" id="count">Risultati</h2></div><span class="small" id="updated"></span></div><div class="grid" id="cards"></div><div class="panel" hidden="" id="empty"><h3>Nessuna scheda corrispondente</h3><p>Prova a cambiare parole o filtri. L'archivio è iniziale: l'assenza di una scheda non significa che il diritto non esista.</p><button id="emptyClear">Mostra tutte le schede</button></div></section></main><div class="a18-footer no-print noprint"><div><a class="a18-brand" href="../index.html"><img alt="" height="39" src="../assets/icons/atlas-mark.png" width="34"/><span>atlas<small>orientamento e supporto</small></span></a><p>Strumenti fondamentali gratuiti · Demo locale</p></div><nav aria-label="Informazioni sul progetto"><a href="../famiglie.html">Famiglie</a><a href="../professionisti.html">Professionisti</a><a href="../fondo-atlas.html">Fondo Atlas</a><a href="../chi-siamo.html">Missione</a><a href="../contatti.html">Contatti</a><a href="../privacy.html">Privacy</a></nav><small>Nessuna autenticazione reale, sincronizzazione o prestazione sanitaria attiva.</small></div><dialog id="detail" aria-labelledby="detailTitle"><button aria-label="Chiudi scheda" class="close" id="close">✕</button><div id="detailBody"></div></dialog><script src="data.js"></script><script>
+
+.record,.field,.detailFacts>div{min-width:0}.field{flex:1 1 184px}.record,.detailFacts,dialog,#detailBody{overflow-wrap:anywhere}
+.record h3,.record p,.record .meta{max-width:100%}.record .dateLine{max-width:100%}
+.record .record-tags{max-width:100%}.tag{white-space:normal}.detailFacts dd{line-height:1.45}
+dialog{max-width:calc(100vw - 24px);overflow-y:auto;overscroll-behavior:contain}
+dialog .close{position:sticky;top:0;z-index:2;background:white}
+#detailTitle{font-size:clamp(20px,4vw,25px);line-height:1.22}.sourceList{padding-left:20px}
+@media(max-width:650px){.field{flex-basis:100%}dialog{padding:16px}.record button{width:100%}.chip{padding:7px 10px}.chips{gap:6px}.diritti-main{width:100%}}
+</style><link href="../assets/demo18.css" rel="stylesheet"/><meta content="#125b96" name="theme-color"/><style>
+@supports not (aspect-ratio:1/1) {
+ @media(min-width:1181px){.a18-navlinks a+a{margin-left:16px}}
+ .a18-toggle span,.guide>*+*{margin-left:8px}
+ .chips>*,.record-tags>*{margin:3px 6px 3px 0}
+ .row>*{margin:4px 8px 4px 0}
+ .archiveSummary>button{margin-top:8px}
+ .checkrow input{margin-right:8px}
+}
+</style></head><body><header class="a18-shell no-print noprint"><div class="a18-topline"></div><div class="a18-nav"><a class="a18-brand" href="../index.html"><img alt="" height="48" src="../assets/icons/atlas-mark.png" width="42"/><span>atlas<small>orientamento e supporto</small></span></a><button aria-controls="a18-navlinks" aria-expanded="false" class="a18-toggle" type="button">Menu <span aria-hidden="true">☰</span></button><nav aria-label="Navigazione principale" class="a18-navlinks" id="a18-navlinks"><a href="../index.html">Home</a><a href="../orientamento.html">Orientamento</a><a href="../strumenti.html">Strumenti</a><a href="../marketplace.html">Servizi</a><a href="../area-famiglia.html">Area personale</a><a href="../biblioteca.html">Biblioteca</a><a aria-current="page" href="index.html">Diritti</a><a href="../account.html">Accedi / Iscriviti</a></nav></div><div class="a18-demobar"><span>DEMO · Archivio con fonti istituzionali</span><a href="../accesso.html">Cambia area dimostrativa</a></div></header><main class="diritti-main" id="contenuto"><section class="hero"><div class="eyebrow">Conoscere. Capire. Agire.</div><h1>Trova i diritti e i sostegni<br/>che possono riguardarti.</h1><p>Informazioni comprensibili, fonti ufficiali e indicazioni per il prossimo passo. Per persone neurodivergenti, famiglie e caregiver, di ogni età.</p><button class="primary" id="start">Inizia il percorso</button></section><div class="notice" role="status">Archivio gratuito. Consulta la fonte ufficiale per verificare i requisiti. La diagnosi da sola non determina il diritto alla prestazione.</div><section class="panel archiveSummary" aria-label="Aggiornamento dell’archivio"><div><h2>Ultimi aggiornamenti</h2><p id="latestSummary">Consulta le novità nazionali, regionali e locali.</p><p class="small">Gli orari sono quelli italiani. I bandi aperti sono ordinati per scadenza. Verifica eventuali proroghe sul sito dell’ente.</p></div><button id="showRecent" class="primary">Vedi gli aggiornamenti</button></section><div class="notice" hidden="" id="archiveError" role="alert">Archivio non disponibile o non valido. Riprova più tardi.</div><section class="panel" id="searchPanel"><div class="guide"><span>1</span> Raccontaci cosa cerchi, senza dati personali</div><h2 style="margin-top:12px">Esplora l'archivio</h2><label for="query">Cosa ti serve?</label><input id="query" placeholder="Es. frequenza, trasporto, autismo, Riccione…" type="search"/><div class="chips" id="categories"></div><div class="guide"><span>2</span> Se vuoi, restringi la ricerca</div><div class="row" style="margin-top:12px"><div class="field"><label for="age">Per chi cerchi?</label><select id="age"><option value="">Tutte le età</option><option value="minori">Bambini e ragazzi (0–17)</option><option value="adulti">Adulti (18+)</option></select></div><div class="field"><label for="region">Regione</label><select id="region"><option value="">Tutta Italia</option></select></div><div class="field"><label for="province">Provincia (facoltativa)</label><input id="province" placeholder="Es. Lecce o LE"/></div><div class="field"><label for="state">Stato della misura</label><select id="state"><option value="">Tutti gli stati</option><option value="bando">Bandi aperti</option><option value="vigente">Prestazioni vigenti</option><option value="sperimentazione">Sperimentazione</option><option value="scaduto">Bandi scaduti</option><option value="transitorio">Disposizioni transitorie</option><option value="futuro">Applicazione futura prevista</option><option value="attesa">In attesa di attuazione</option><option value="esito">Graduatorie</option><option value="pagamenti">Pagamenti</option><option value="riparto">Riparto di fondi</option><option value="continuita">Continuità dei piani</option><option value="verifica">Da verificare</option><option value="aggiornare">Decorrenza da verificare</option><option value="archivio">Periodo concluso</option></select></div><div class="field"><label for="scope">Ambito</label><select id="scope"><option value="">Tutti gli ambiti</option><option value="nazionale">Nazionale</option><option value="regionale">Regionale</option><option value="locale">Ambito sociale</option><option value="provinciale">Provincia</option><option value="comunale">Comune</option><option value="sanitario">Azienda sanitaria</option></select></div><button id="clear">Azzera filtri</button></div><label class="checkrow" for="recent"><input id="recent" type="checkbox"/> Solo novità verificate dell’ultimo aggiornamento</label><div class="notice">Per cercare un Comune, scrivi il nome nel campo di ricerca. Selezionando una regione vedrai anche le misure nazionali. Per gli avvisi di zona controlla i Comuni ammessi nella fonte ufficiale.</div></section><section id="results"><div class="resultsHead"><div><div class="guide"><span>3</span> Scopri i prossimi passi</div><h2 aria-live="polite" id="count">Risultati</h2></div><span class="small" id="updated"></span></div><div class="grid" id="cards"></div><div class="panel" hidden="" id="empty"><h3>Nessuna scheda corrispondente</h3><p>Prova a cambiare parole o filtri. La copertura degli avvisi locali è parziale. Controlla anche il sito del tuo Comune.</p><button id="emptyClear">Mostra tutte le schede</button></div></section></main><div class="a18-footer no-print noprint"><div><a class="a18-brand" href="../index.html"><img alt="" height="39" src="../assets/icons/atlas-mark.png" width="34"/><span>atlas<small>orientamento e supporto</small></span></a><p>Strumenti fondamentali gratuiti · Demo locale</p></div><nav aria-label="Informazioni sul progetto"><a href="../famiglie.html">Famiglie</a><a href="../professionisti.html">Professionisti</a><a href="../fondo-atlas.html">Fondo Atlas</a><a href="../chi-siamo.html">Missione</a><a href="../contatti.html">Contatti</a><a href="../privacy.html">Privacy</a></nav><small>Nessuna autenticazione reale, sincronizzazione o prestazione sanitaria attiva.</small></div><dialog id="detail" aria-labelledby="detailTitle"><button aria-label="Chiudi scheda" class="close" id="close">✕</button><div id="detailBody"></div></dialog><script src="data.js?v=20261219"></script><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const regions=['Abruzzo','Basilicata','Calabria','Campania','Emilia-Romagna','Friuli-Venezia Giulia','Lazio','Liguria','Lombardia','Marche','Molise','Piemonte','Puglia','Sardegna','Sicilia','Toscana','Trentino-Alto Adige','Umbria','Valle d’Aosta','Veneto'];
-const statuses={vigente:'Vigente',sperimentazione:'Sperimentazione · verifica territorio',scaduto:'Bando scaduto',proposta:'Proposta · non vigente',bando:'Bando aperto',futuro:'Applicazione futura prevista',attesa:'In attesa di attuazione',transitorio:'Disposizione transitoria'};
-const scopes={nazionale:'Nazionale',regionale:'Regionale',locale:'Locale / comunale'};
-const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const statuses={vigente:'Vigente',sperimentazione:'Sperimentazione · verifica territorio',scaduto:'Bando scaduto',proposta:'Proposta · non vigente',bando:'Bando aperto',futuro:'Applicazione futura prevista',attesa:'In attesa di attuazione',transitorio:'Disposizione transitoria',pagamenti:'Pagamenti',riparto:'Riparto di fondi',esito:'Graduatoria pubblicata',continuita:'Continuità dei piani',verifica:'Da verificare',aggiornare:'Decorrenza da verificare',archivio:'Periodo concluso'};
+const scopes={nazionale:'Nazionale',regionale:'Regionale',locale:'Ambito sociale',comunale:'Comunale',provinciale:'Provinciale',sanitario:'Azienda sanitaria'};
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const geo=s=>norm(s).replace(/ /g,'');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const isDate=v=>/^\d{4}-\d{2}-\d{2}$/.test(v);
 const validDate=v=>typeof v==='string' && (isDate(v)||/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/.test(v)) && Number.isFinite(Date.parse(v));
-const dateRome=now=>new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Rome'}).format(now);
+const dayFormatter=new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Rome'});
+const dateRome=now=>dayFormatter.format(now);
 function safeLink(url){try{return new URL(url).protocol==='https:'}catch(e){return false}}
 function validate(d){
  if(!d||d.schemaVersion!==1||!Array.isArray(d.records)||!isDate(d.updated))throw Error('Formato archivio non valido');
@@ -23,9 +42,11 @@ function validate(d){
   for(const k of ['audience','regions','provinces','requirements','steps','keywords'])if(!Array.isArray(r[k])||r[k].some(x=>typeof x!=='string'))throw Error('Elenco non valido: '+k);
   for(const k of ['publication','opens','effective','changes','law','amount','scope','kind'])if(r[k]!=null&&typeof r[k]!=='string')throw Error('Campo facoltativo non valido: '+k);
   if(!r.id||!r.title||seen.has(r.id))throw Error('ID duplicato o titolo assente: '+r.id);seen.add(r.id);
-  if(!Object.hasOwn(statuses,r.status)||!safeLink(r.source)||!isDate(r.checked)||r.deadline&&!validDate(r.deadline)||r.opens&&!validDate(r.opens)||r.publication&&!isDate(r.publication))throw Error('Stato, data o fonte non validi: '+r.id);
-  if(r.scope&&!Object.hasOwn(scopes,r.scope))throw Error('Ambito non valido: '+r.id);
+  if(!Object.prototype.hasOwnProperty.call(statuses,r.status)||!safeLink(r.source)||!isDate(r.checked)||r.deadline&&!validDate(r.deadline)||r.opens&&!validDate(r.opens)||r.publication&&!isDate(r.publication))throw Error('Stato, data o fonte non validi: '+r.id);
+  if(r.scope&&!Object.prototype.hasOwnProperty.call(scopes,r.scope))throw Error('Ambito non valido: '+r.id);
   if(r.links&&(!Array.isArray(r.links)||r.links.some(x=>typeof x.name!=='string'||!safeLink(x.url))))throw Error('Link non valido: '+r.id);
+  if(r.periods&&(!Array.isArray(r.periods)||!r.periods.length||r.periods.some((p,i)=>!p.year||!validDate(p.end)||(i&&Date.parse(p.end)<=Date.parse(r.periods[i-1].end)))))throw Error('Annualità non valide');
+  for(const key of ['applyFrom','validThrough'])if(r[key]&&!validDate(r[key]))throw Error('Decorrenza non valida');
   if(r.municipalities&&(!Array.isArray(r.municipalities)||r.municipalities.some(x=>typeof x!=='string')))throw Error('Comuni non validi: '+r.id);
  }
  return d;
@@ -36,10 +57,18 @@ regions.forEach(x=>$('region').add(new Option(x,x)));
 function scopeOf(r){return r.scope||(r.regions.length?'regionale':'nazionale')}
 function passed(value,now=Date.now()){if(!value)return false;return isDate(value)?dateRome(now)>value:now>=Date.parse(value)}
 function started(value,now=Date.now()){if(!value)return true;return isDate(value)?dateRome(now)>=value:now>=Date.parse(value)}
+function currentPeriod(r,now=Date.now()){
+ if(!r.periods)return null;
+ return r.periods.find(p=>!passed(p.end,now))||r.periods[r.periods.length-1];
+}
+function cutoff(r,now=Date.now()){const p=currentPeriod(r,now);return p?p.end:r.deadline}
 function stateOf(r,now=Date.now()){
- if(r.kind==='transizione')return passed(r.deadline,now)?'futuro':'transitorio';
+ if(r.kind==='transizione')return passed(r.deadline,now)?'aggiornare':'transitorio';
+ if(r.kind==='verifica')return r.deadline&&passed(r.deadline,now)?'archivio':'verifica';
+ if(r.validThrough&&passed(r.validThrough,now))return 'archivio';
+ if(r.applyFrom&&started(r.applyFrom,now))return 'aggiornare';
  if(r.kind==='bando'||(!r.kind&&r.deadline&&validDate(r.deadline))){
-  if(passed(r.deadline,now)||r.status==='scaduto')return 'scaduto';
+  if(passed(cutoff(r,now),now)||r.status==='scaduto')return 'scaduto';
   if(!started(r.opens,now))return 'futuro';
   return 'bando';
  }
@@ -49,46 +78,81 @@ function dateLabel(value){
  if(!value)return '';
  return isDate(value)?new Intl.DateTimeFormat('it-IT',{dateStyle:'long',timeZone:'Europe/Rome'}).format(new Date(value+'T12:00:00+01:00')):new Intl.DateTimeFormat('it-IT',{dateStyle:'long',timeStyle:'short',timeZone:'Europe/Rome'}).format(new Date(value))
 }
-function deadlineText(r){
- if(!r.deadline)return '';
- let prefix=r.kind==='transizione'?'Termine vecchia procedura':stateOf(r)==='scaduto'?'Domande chiuse il':'Scadenza domanda';
- return prefix+': '+dateLabel(r.deadline)+(r.kind==='transizione'&&passed(r.deadline)?' (termine trascorso secondo l’avviso)':'');
+function deadlineText(r,now=Date.now(),all=false){
+ const end=cutoff(r,now);if(!end)return '';
+ if(r.periods){
+  const show=p=>'Annualità '+p.year+' · '+dateLabel(p.end)+(passed(p.end,now)?' (termine trascorso)':'');
+  if(all)return r.periods.map(show).join(' / ');
+  return show(currentPeriod(r,now));
+ }
+ const expired=passed(end,now);
+ const label=r.deadlineLabel||dateLabel(end);
+ if(r.kind==='transizione')return 'Vecchia procedura · '+label+(expired?' (termine trascorso)':'');
+ if(r.kind==='verifica')return 'Data indicata dall’ente · '+label+(expired?' (termine trascorso)':'');
+ return (expired?'Domande chiuse il ':'Domanda entro il ')+label;
+}
+function deadlineSort(r){
+ const value=cutoff(r);
+ return value?value+(isDate(value)?'T24:00':''):'9999';
+}
+function territoryText(r){
+ return r.regions.length===1&&!norm(r.territory).includes(norm(r.regions[0]))?r.regions[0]+' · '+r.territory:r.territory;
 }
 function tagClass(state){return state==='bando'?'open':state==='scaduto'?'closed':state==='vigente'?'info':'warn'}
 function badges(r){
  const st=stateOf(r);
- return '<div class="record-tags"><span class="tag '+tagClass(st)+'">'+esc(statuses[st])+'</span><span class="tag">'+esc(scopes[scopeOf(r)])+'</span>'+(r.partial?'<span class="tag review">Verifica parziale</span>':'')+'</div>';
+ return '<div class="record-tags"><span class="tag '+tagClass(st)+'">'+esc(statuses[st])+'</span><span class="tag">'+esc(scopes[scopeOf(r)])+'</span>'+(r.partial&&st!=='verifica'?'<span class="tag review">Verifica parziale</span>':'')+'</div>';
 }
 function renderChips(){
  const cats=['',...new Set(data.records.map(r=>r.category))];if(!cats.includes(category))category='';
- $('categories').replaceChildren();for(const c of cats){const b=document.createElement('button');b.className='chip'+(c===category?' active':'');b.textContent=c||'Tutte le categorie';b.setAttribute('aria-pressed',String(c===category));b.onclick=()=>{category=c;render()};$('categories').append(b)}
+ $('categories').textContent='';for(const c of cats){const b=document.createElement('button');b.className='chip'+(c===category?' active':'');b.textContent=c||'Tutte le categorie';b.setAttribute('aria-pressed',String(c===category));b.onclick=()=>{category=c;render()};$('categories').append(b)}
+}
+const provinceIndex=new Map();
+const provinceSets=[
+'AQ L’Aquila|CH Chieti|PE Pescara|TE Teramo','MT Matera|PZ Potenza','CZ Catanzaro|CS Cosenza|KR Crotone|RC Reggio Calabria|RC Reggio di Calabria|VV Vibo Valentia','AV Avellino|BN Benevento|CE Caserta|NA Napoli|SA Salerno',
+'BO Bologna|FE Ferrara|FC Forlì Cesena|MO Modena|PR Parma|PC Piacenza|RA Ravenna|RE Reggio Emilia|RE Reggio nell’Emilia|RN Rimini',
+'GO Gorizia|PN Pordenone|TS Trieste|UD Udine','FR Frosinone|LT Latina|RI Rieti|RM Roma|VT Viterbo','GE Genova|IM Imperia|SP La Spezia|SV Savona','BG Bergamo|BS Brescia|CO Como|CR Cremona|LC Lecco|LO Lodi|MN Mantova|MI Milano|MB Monza e della Brianza|MB Monza Brianza|MB Monza|PV Pavia|SO Sondrio|VA Varese',
+'AN Ancona|AP Ascoli Piceno|FM Fermo|MC Macerata|PU Pesaro Urbino|PU Pesaro e Urbino','CB Campobasso|IS Isernia',
+'AL Alessandria|AT Asti|BI Biella|CN Cuneo|NO Novara|TO Torino|VB Verbano Cusio Ossola|VC Vercelli','BA Bari|BT Barletta Andria Trani|BT BAT|BR Brindisi|FG Foggia|LE Lecce|TA Taranto',
+'CA Cagliari|CI Sulcis Iglesiente|CI Carbonia Iglesias|NU Nuoro|OR Oristano|SS Sassari|SU Sud Sardegna|OG Ogliastra|OT Gallura Nord Est Sardegna|OT Olbia Tempio|VS Medio Campidano',
+'AG Agrigento|CL Caltanissetta|CT Catania|EN Enna|ME Messina|PA Palermo|RG Ragusa|SR Siracusa|TP Trapani',
+'AR Arezzo|FI Firenze|GR Grosseto|LI Livorno|LU Lucca|MS Massa Carrara|PI Pisa|PT Pistoia|PO Prato|SI Siena','BZ Bolzano|BZ Bozen|TN Trento','PG Perugia|TR Terni','AO Aosta','BL Belluno|PD Padova|RO Rovigo|TV Treviso|VE Venezia|VR Verona|VI Vicenza'];
+provinceSets.forEach((s,i)=>s.split('|').forEach(pair=>{
+ const code=pair.slice(0,2),name=pair.slice(3);
+ for(const key of [code,name])provinceIndex.set(geo(key),{code,region:regions[i]});
+}));
+function provinceMatches(r,term){
+ if(!term||!r.regions.length)return true;
+ const key=geo(term),p=provinceIndex.get(key);
+ if(r.provinces.length)return r.provinces.some(n=>geo(n)===key||(p&&n===p.code));
+ return !!p&&r.regions.includes(p.region);
 }
 function matches(r){
  const q=norm($('query').value).split(/\s+/).filter(Boolean),a=$('age').value,reg=norm($('region').value),prov=norm($('province').value);
- const hay=norm([r.title,r.category,r.summary,r.territory,r.law,r.changes,r.amount,...r.keywords,...r.requirements,...r.steps,...(r.municipalities||[])].join(' '));
- return (!$('state').value||stateOf(r)===$('state').value)&&(!$('scope').value||scopeOf(r)===$('scope').value)&&(!$('recent').checked||r.recent)&&(!category||r.category===category)&&(!a||r.audience.includes(a))&&(!reg||!r.regions.length||r.regions.some(x=>norm(x)===reg))&&(!prov||!r.provinces.length||r.provinces.some(x=>norm(x)===prov))&&q.every(x=>hay.includes(x))
+ const hay=norm([r.title,r.category,r.summary,r.territory,...r.regions,...r.provinces,r.law,r.changes,r.effective,r.amount,r.note,...r.keywords,...r.requirements,...r.steps,...(r.municipalities||[])].join(' '));
+ return (!$('state').value||stateOf(r)===$('state').value)&&(!$('scope').value||scopeOf(r)===$('scope').value)&&(!$('recent').checked||r.recent)&&(!category||r.category===category)&&(!a||r.audience.includes(a))&&(!reg||!r.regions.length||r.regions.some(x=>norm(x)===reg))&&provinceMatches(r,prov)&&q.every(x=>hay.includes(x))
 }
-function rank(r){const st=stateOf(r);return r.priority&&st==='transitorio'?0:st==='bando'?1:st==='scaduto'?4:r.recent?2:3}
+function rank(r){const st=stateOf(r);return st==='bando'?0:r.priority&&st==='transitorio'?1:st==='scaduto'||st==='archivio'?5:st==='verifica'||st==='esito'?4:r.recent?2:3}
 function render(){
  renderChips();
- const rr=data.records.filter(matches).sort((a,b)=>rank(a)-rank(b)||(rank(a)===1?((a.deadline||'9999').localeCompare(b.deadline||'9999')):((b.publication||b.checked).localeCompare(a.publication||a.checked))));
+ const rr=data.records.filter(matches).sort((a,b)=>rank(a)-rank(b)||(rank(a)===0?deadlineSort(a).localeCompare(deadlineSort(b)):((b.publication||b.checked).localeCompare(a.publication||a.checked))));
  $('count').textContent=rr.length+' '+(rr.length===1?'scheda trovata':'schede trovate');
  $('updated').textContent='Archivio: '+(isDate(data.updated)?dateLabel(data.updated):data.updated);
- $('latestSummary').textContent=data.records.length+' schede nell’archivio · '+data.records.filter(r=>r.recent).length+' aggiornamenti nel rilascio del '+(isDate(data.updated)?dateLabel(data.updated):data.updated)+'.';
- $('cards').replaceChildren();$('empty').hidden=rr.length!==0;
+ $('latestSummary').textContent=data.records.length+' schede nell’archivio · '+data.records.filter(r=>r.recent).length+' novità verificate al '+(isDate(data.updated)?dateLabel(data.updated):data.updated)+'.';
+ $('cards').textContent='';$('empty').hidden=rr.length!==0;
  for(const r of rr){
   const el=document.createElement('article');el.className='record';el.dataset.recordId=r.id;
-  el.innerHTML=badges(r)+'<h3>'+esc(r.title)+'</h3><div class="meta">'+esc(r.category)+' · '+esc(r.territory)+'</div><p>'+esc(r.summary)+'</p>'+(r.deadline?'<div class="dateLine '+(stateOf(r)==='transitorio'||stateOf(r)==='bando'?'urgent':'')+'">'+esc(deadlineText(r))+'</div>':'')+'<div class="small">Fonte: '+esc(r.sourceName)+' · Verifica: '+esc(dateLabel(r.checked))+'</div><button class="primary" style="margin-top:13px">Apri scheda →</button>';
+  el.innerHTML=badges(r)+'<h3>'+esc(r.title)+'</h3><div class="meta">'+esc(r.category)+' · '+esc(territoryText(r))+'</div><p>'+esc(r.summary)+'</p>'+(r.deadline?'<div class="dateLine '+(stateOf(r)==='transitorio'||stateOf(r)==='bando'?'urgent':'')+'">'+esc(deadlineText(r))+'</div>':'')+'<div class="small">Fonte: '+esc(r.sourceName)+' · Verifica: '+esc(dateLabel(r.checked))+'</div><button class="primary" style="margin-top:13px">Apri scheda →</button>';
   el.querySelector('button').onclick=()=>openRecord(r);$('cards').append(el);
  }
 }
 function openRecord(r){
  const list=(a,cls='')=>'<ul class="'+cls+'">'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
  const fact=(label,value)=>value?'<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>':'';
- const detail=[fact('Ambito e territorio',scopes[scopeOf(r)]+' · '+r.territory),fact('Pubblicazione',r.publication?dateLabel(r.publication):''),fact('Decorrenza',r.effective),fact('Importo / natura economica',r.amount),fact('Scadenza',deadlineText(r)),fact('Riferimenti',r.law)].join('');
+ const detail=[fact('Ambito e territorio',scopes[scopeOf(r)]+' · '+territoryText(r)),fact('Pubblicazione o atto',r.publicationLabel||(r.publication?dateLabel(r.publication):'')),fact('Decorrenza',r.effective),fact('Importo / natura economica',r.amount),fact('Scadenza',deadlineText(r,Date.now(),true)),fact('Riferimenti',r.law)].join('');
  const links=[{name:r.sourceName,url:r.source},...(r.links||[])];
  $('detailBody').innerHTML=badges(r)+'<h2 id="detailTitle" style="margin-top:12px">'+esc(r.title)+'</h2><p>'+esc(r.summary)+'</p><dl class="detailFacts">'+detail+'</dl>'+(r.changes?'<h3>Cosa cambia</h3><p>'+esc(r.changes)+'</p>':'')+'<h3>Destinatari e requisiti da verificare</h3>'+list(r.requirements)+'<h3>Cosa fare</h3>'+list(r.steps,'steps')+(r.note?'<div class="notice">'+esc(r.note)+'</div>':'')+'<h3>Fonti ufficiali</h3><ul class="sourceList">'+links.map(x=>'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.name)+' ↗</a></li>').join('')+'</ul><p class="small">ID: '+esc(r.id)+' · Ultima verifica: '+esc(dateLabel(r.checked))+'</p><p class="'+(r.partial?'review-note':'small')+'">'+esc(r.review)+'</p>';
- $('detail').showModal();
+ $('detail').showModal();$('detail').scrollTop=0;
 }
 const fields=['query','age','region','province','state','scope'];
 function clearFilters(){category='';for(const x of fields)$(x).value='';$('recent').checked=false;render()}
@@ -98,6 +162,13 @@ $('clear').onclick=$('emptyClear').onclick=clearFilters;
 $('showRecent').onclick=()=>{clearFilters();$('recent').checked=true;render();$('results').scrollIntoView({behavior:'smooth'})};
 $('start').onclick=()=>{$('searchPanel').scrollIntoView({behavior:'smooth'});$('query').focus({preventScroll:true})};
 $('close').onclick=()=>$('detail').close();
+let lastRefresh=Date.now();
+function refreshDates(){
+ const now=Date.now(),dirty=data.records.some(r=>stateOf(r,lastRefresh)!==stateOf(r,now)||cutoff(r,lastRefresh)!==cutoff(r,now));
+ lastRefresh=now;if(dirty)render();
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDates()});
+window.setInterval(refreshDates,30000);
 const preset=new URLSearchParams(location.search).get('categoria');if(preset==='economici')category='Contributi economici';
 render();
 </script><script defer="" src="../assets/demo18.js"></script></body></html>
